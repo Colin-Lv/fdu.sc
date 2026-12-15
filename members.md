@@ -60,6 +60,12 @@ members:
     major: 计算与智能创新学院--人工智能
     github: zouningcan
     photo: https://github.com/zouningcan.png?size=400
+  - name: 俞舜云
+    en: CloudingYu
+    cohort: 2024
+    major: 计算机科学与技术（拔尖人才试验班）
+    github: cloudingyu
+    photo: https://github.com/cloudingyu.png?size=400
 ---
 
 <MembersPage />
