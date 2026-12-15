@@ -72,6 +72,10 @@ members:
     major: 信息安全
     github: zhi-ping
     photo: https://github.com/zhi-ping.png?size=400
+  - name: 李睿洋
+    cohort: 2024
+    github: ryannyui
+    photo: https://github.com/ryannyui.png?size=400
 ---
 
 <MembersPage />
