@@ -55,7 +55,6 @@ export default defineConfig({
       { text: '成员', link: '/members' },
       { text: 'FOI', link: 'https://foi.fdu.sc/' },
       { text: 'Slides', link: 'https://slides.fdu.sc/' },
-      { text: '集群', link: 'https://fdusc.moe' },
     ],
 
     socialLinks: [
