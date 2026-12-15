@@ -66,6 +66,12 @@ members:
     major: 计算机科学与技术（拔尖人才试验班）
     github: cloudingyu
     photo: https://github.com/cloudingyu.png?size=400
+  - name: 卢修齐
+    en: 2h1p1ng
+    cohort: 2024
+    major: 信息安全
+    github: zhi-ping
+    photo: https://github.com/zhi-ping.png?size=400
 ---
 
 <MembersPage />
