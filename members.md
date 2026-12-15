@@ -76,6 +76,11 @@ members:
     cohort: 2024
     github: ryannyui
     photo: https://github.com/ryannyui.png?size=400
+  - name: 于文阔
+    cohort: 2024
+    role: 队员
+    github: youwike233
+    photo: https://avatars.githubusercontent.com/u/64507404?v=4&size=400
 ---
 
 <MembersPage />
