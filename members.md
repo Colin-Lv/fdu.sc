@@ -54,6 +54,12 @@ members:
     focus: [HPC, 性能分析, Slurm]
     github: Zecyel
     photo: https://github.com/Zecyel.png?size=400
+  - name: 邹柠灿
+    en: Zou Ning Can
+    cohort: 2026
+    major: 计算与智能创新学院--人工智能
+    github: zouningcan
+    photo: https://github.com/zouningcan.png?size=400
 ---
 
 <MembersPage />
